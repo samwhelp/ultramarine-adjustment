@@ -1,0 +1,23 @@
+
+
+##
+## # cursor-config
+##
+
+
+
+
+##
+## ## Package / default-cursors
+##
+
+libXcursor
+
+
+
+
+##
+## ## Package / cursor-theme
+##
+
+breeze-cursor-theme
