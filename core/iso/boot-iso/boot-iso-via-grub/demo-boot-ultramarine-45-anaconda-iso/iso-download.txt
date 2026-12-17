@@ -1,0 +1,16 @@
+
+
+
+
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso
+
+
+
+
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-xfce-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-gnome-45-live-anaconda-x86_64.iso.sha256sum
+https://images.fyralabs.com/isos/ultramarine/45/ultramarine-niri-45-live-anaconda-x86_64.iso.sha256sum
